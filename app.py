@@ -70,6 +70,19 @@ def submit():
 def success():
     return render_template("success.html")
 
+@app.route("/submittodoitem", methods=["POST"])
+def submit():
+
+    itemName=request.form["itemName"]
+    itemDescription=request.form["itemDescription"]
+
+    collection.insert_one({
+        "itemName":itemName,
+        "itemDescription":itemDescription
+    })
+
+    return "Saved"
+
 
 if __name__ == "__main__":
     app.run(debug=True)
