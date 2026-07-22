@@ -207,6 +207,6 @@ Example packages:
 
 **Abhijeet Patel**
 
-B.Tech Graduate | DevOps & Site Reliability Engineering Enthusiast
+B.Tech Graduate | DevOps & Site Reliability Engineering & Production Support Engineer
 
 GitHub: https://github.com/abhijeetpatel-06
